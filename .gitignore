@@ -1,0 +1,25 @@
+
+# Binary datasets
+*.bin
+
+# Compiled executables
+signal_generator
+cpu_processing
+gpu_processing
+vector_add
+
+# Object files
+*.o
+*.obj
+
+# Temporary files
+*.tmp
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Keep empty folders
+!data/.gitkeep
+!results/.gitkeep
